@@ -1,0 +1,6 @@
+{
+  "name": "FINDLY",
+  "description": "AI Powered Campus Lost & Found System — Lost something? Let AI help you find it.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
