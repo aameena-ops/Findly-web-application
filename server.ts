@@ -7,7 +7,7 @@ import type { CampusReport } from './src/types.ts';
 import { GeminiServiceError, analyzeLostAndFoundMatches } from './server/geminiMatcher.ts';
 import { analyzeLostAndFoundRuleBased } from './server/smartMatcher.ts';
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;
 
 function sanitizeReportForAI(raw: unknown): CampusReport | null {
   if (!raw || typeof raw !== 'object') return null;
