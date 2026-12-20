@@ -159,3 +159,9 @@ Available variables:
 - `users/{userId}/private/{docId}` — Private user email record.
 - `admins/{userId}` — Authorized administrator membership documents.
 - `appConfig/{docId}` — One-time sample data seed sentinel.
+
+---
+
+## Author
+
+Shaik Mohammed Aameena Thabassum
